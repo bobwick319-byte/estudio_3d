@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "estudio3d": {
+      "command": "python",
+      "args": ["servidor_claude.py"]
+    }
+  }
+}
